@@ -1,0 +1,2 @@
+n,grover_auc,mxdna_auc,auc_difference,delong_p,mcnemar_p,grover_only_correct,mxdna_only_correct,grover_errors,mxdna_errors
+156,0.9807565789473685,0.9851973684210527,0.0044407894736842035,0.38881103518297044,1.0,0,1,5,4

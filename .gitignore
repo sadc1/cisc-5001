@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# GitHub folders / externally maintained source
+MxDNA/
+external/MxDNA/
+models/grover/
+models/mxdna/MxDNA-core/
+models/mxdna/MxDNA-full/
+
+# Large genomic reference files
+data/hg38/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.joblib
+
+# Build artifacts
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Environment and editor files
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+*.save

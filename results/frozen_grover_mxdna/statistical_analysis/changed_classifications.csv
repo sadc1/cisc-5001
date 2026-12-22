@@ -1,0 +1,2 @@
+chrom,start,label,motif,repeat_copies,zero_gate_probability,learned_gate_probability,zero_gate_prediction,learned_gate_prediction,grover_correct,mxdna_correct
+chr9,113250532,0,,,0.990624,0.24920595,1,0,False,True

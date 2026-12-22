@@ -1,0 +1,5 @@
+group,n,positive,negative,grover_errors,mxdna_errors,corrected_errors,introduced_errors,mean_absolute_probability_change,grover_recall,mxdna_recall
+2-5 copies,15,15,0,4,4,0,0,0.006099782719400016,0.7333333333333333,0.7333333333333333
+6-15 copies,30,30,0,0,0,0,0,1.0770999999987207e-05,1.0,1.0
+16-25 copies,22,22,0,1,1,0,0,0.002032618076363638,0.9545454545454546,0.9545454545454546
+Over 25 copies,29,29,0,0,0,0,0,0.0034805958620689813,1.0,1.0

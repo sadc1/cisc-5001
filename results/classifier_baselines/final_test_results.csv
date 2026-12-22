@@ -1,0 +1,2 @@
+pooling,classifier,accuracy,precision,recall,f1,roc_auc,tn,fp,fn,tp
+mean,LogisticRegression,0.8653846153846154,0.8933333333333333,0.8375,0.864516129032258,0.9276315789473684,68,8,13,67

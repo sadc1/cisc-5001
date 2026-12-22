@@ -1,0 +1,4 @@
+group,n,positive,negative,grover_errors,mxdna_errors,corrected_errors,introduced_errors,mean_absolute_probability_change,grover_recall,mxdna_recall
+1-2 bp,40,40,0,0,0,0,0,0.0026116790000000056,1.0,1.0
+3-5 bp,32,32,0,1,1,0,0,0.0012969999275,0.96875,0.96875
+6+ bp,24,24,0,4,4,0,0,0.003812649616291672,0.8333333333333334,0.8333333333333334

@@ -1,0 +1,5 @@
+quantile,gc_fraction
+Minimum,0.0508
+33rd percentile,0.3633
+67th percentile,0.4297
+Maximum,0.793
